@@ -1,0 +1,4 @@
+grep -w -f Y_linked.lst combined.r.q0.cov | column -t | less -S
+
+run this command and check manually if everything looks ok  if anything has ratio < 1 or near to 1 probably remove
+

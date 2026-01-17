@@ -1,0 +1,8 @@
+/dfs7/grylee/hgshukla/HiC_Project/A7/RNA_seq/A7/Rep_1/RSEM/A7_1.genes.results
+/dfs7/grylee/hgshukla/HiC_Project/A7/RNA_seq/A7/Rep_2/RSEM/A7_2.genes.results
+/dfs7/grylee/hgshukla/HiC_Project/A7/RNA_seq/A7/Rep_3/RSEM/A7_3.genes.results
+/dfs7/grylee/hgshukla/HiC_Project/A7/RNA_seq/A7/Rep_4/RSEM/A7_4.genes.results
+/dfs7/grylee/hgshukla/HiC_Project/A7/RNA_seq/A4/Rep_1/RSEM/A4_1.genes.results
+/dfs7/grylee/hgshukla/HiC_Project/A7/RNA_seq/A4/Rep_2/RSEM/A4_2.genes.results
+/dfs7/grylee/hgshukla/HiC_Project/A7/RNA_seq/A4/Rep_3/RSEM/A4_3.genes.results
+/dfs7/grylee/hgshukla/HiC_Project/A7/RNA_seq/A4/Rep_4/RSEM/A4_4.genes.results

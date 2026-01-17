@@ -1,0 +1,28 @@
+MULLER	CONTIG	ORIENTATION	LENGTH	EVIDENCE
+2L	ptg000002l	+	24557072	Align_with_ISOhifi,Align_with_A4Hifi
+
+2R	ptg000014l	-	1090814	Align_with_ISOhifi,Align_with_A4Hifi
+2R	ptg000034l	+	609168	Align_with_ISOhifi,Align_with_A4Hifi
+2R	ptg000072l	-	321110	Align_with_ISOhifi,Align_with_A4Hifi
+2R	ptg000041l	-	144095	Align_with_ISOhifi,Align_with_A4Hifi
+2R	ptg000010l	-	1915987	Align_with_ISOhifi,Align_with_A4Hifi
+2R	ptg000009l	-	21515918	Align_with_ISOhifi,Align_with_A4Hifi
+
+3L	ptg000007l	+	24578001	Align_with_ISOhifi,Align_with_A4Hifi
+3L	ptg000012l	-	4354316	Align_with_ISOhifi,Align_with_A4Hifi
+
+3R	ptg000015l	+	3256388	Align_with_ISOhifi,Align_with_A4Hifi
+3R	ptg000073l	+	462074	Align_with_ISOhifi,Align_with_A4Hifi
+3R	ptg000049l	-	647758	Align_with_ISOhifi,Align_with_A4Hifi
+3R	ptg000013l	-	556716	Align_with_ISOhifi,Align_with_A4Hifi
+3R	ptg000059l	-	720576	Align_with_ISOhifi,Align_with_A4Hifi
+3R	ptg000099l	+	116796	Align_with_ISOhifi,Align_with_A4Hifi
+3R	ptg000068l	-	942416	Align_with_ISOhifi,Align_with_A4Hifi
+3R	ptg000195l	+	110489	Align_with_ISOhifi,Align_with_A4Hifi
+3R	ptg000006l	+	28448448	Align_with_ISOhifi,Align_with_A4Hifi
+
+4	ptg000027l	-	1248264	Align_with_ISOhifi,Align_with_A4Hifi
+4	ptg000164l	-	86462	Align_with_ISOhifi,Align_with_A4Hifi
+
+X	ptg000001l	+	14503162	Align_with_ISOhifi,Align_with_A4Hifi
+X	ptg000019l	+	11348418	Align_with_ISOhifi,Align_with_A4Hifi
