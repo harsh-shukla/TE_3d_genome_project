@@ -61,4 +61,7 @@ Scripts are numbered to indicate the order of operations (e.g., `1_run_mapping.s
 ---
 
 ## 📄 Citation
-Shukla, H., Huang, Y., Gao, Z.Y., & Lee, Y.C.G. (2025). Polymorphic 3D genome architecture mediated by transposable elements. bioRxiv
+
+If you use this work in your research, please cite:
+
+> Shukla, H.G., Huang, Y., Gao, Z.Y., & Lee, Y.C.G. (in press). Polymorphic 3D genome architecture mediated by transposable elements in *Drosophila*. *Genome Research*. https://doi.org/10.1101/gr.281944.126
